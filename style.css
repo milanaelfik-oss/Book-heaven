@@ -1,0 +1,154 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html { scroll-behavior: smooth; }
+body {
+  font-family: 'Roboto', sans-serif;
+  color: #333;
+  background: #eaeaea;
+  font-size: 16px;
+}
+.section-main {
+  background: #556b2f;
+  padding: 40px 20px 120px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+.section-main-logo { width: 160px; height: 120px; object-fit: contain; }
+.section-main-title {
+  margin-top: 20px;
+  color: #fff;
+  font-family: 'Lora', serif;
+  font-size: 55px;
+  font-weight: 700;
+}
+.section-main-subtitle {
+  margin-top: 40px;
+  color: #fff;
+  font-size: 22px;
+  font-weight: 500;
+}
+.section-main-button, .footer-button {
+  display: inline-block;
+  margin-top: 30px;
+  padding: 12px 30px;
+  color: #fff;
+  background: #8fbc8f;
+  border: 0;
+  border-radius: 25px;
+  font: 700 16px 'Roboto', sans-serif;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background .2s, transform .2s;
+}
+.section-main-button:hover, .footer-button:hover { background: #729b72; transform: translateY(-2px); }
+.second-section {
+  width: min(1100px, 92%);
+  margin: 0 auto;
+  padding: 100px 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 45px;
+}
+.second-section-img {
+  width: min(500px, 48%);
+  border: 5px solid #556b2f;
+  border-radius: 20px;
+}
+.second-section-info { margin-left: 30px; max-width: 600px; }
+.section-subtitle {
+  margin: 0 0 10px;
+  color: #8fbc8f;
+  font-size: 18px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+.section-title {
+  margin: 0 0 40px;
+  color: #556b2f;
+  font-size: 32px;
+  font-weight: 700;
+  text-transform: capitalize;
+}
+.second-section-text { margin: 30px 0; color: #666; font-size: 18px; line-height: 1.7; }
+.second-section-name { margin-top: 25px; color: #556b2f; }
+.second-section-name2 { color: #8fbc8f; font-weight: 700; text-transform: uppercase; }
+.third-section {
+  padding: 100px 20px;
+  background: #f5f5f5;
+  text-align: center;
+}
+.third-section .section-title { margin-bottom: 0; }
+.third-section-books {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  flex-wrap: wrap;
+  gap: 30px;
+  margin-top: 50px;
+}
+.third-section-book {
+  width: 220px;
+  padding: 10px 20px 25px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 5px 18px #00000012;
+  transition: transform .2s;
+}
+.third-section-book:hover { transform: translateY(-6px); }
+.book-img { width: 100%; height: 200px; object-fit: contain; }
+.book-title { margin: 10px 0 5px; color: #556b2f; font-size: 22px; font-weight: 700; }
+.book-author { margin: 2px 0; color: #666; }
+.book-price { margin-top: 12px; color: #8fbc8f; font-size: 20px; font-weight: 700; }
+.footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 100px 20px;
+  background: #2f4f4f;
+  text-align: center;
+}
+.footer-title { margin-bottom: 20px; color: #fff; }
+.footer-text {
+  width: min(600px, 95%);
+  margin: 0 auto 20px;
+  color: #8fbc8f;
+  font-size: 20px;
+  line-height: 1.6;
+}
+.footer-text-main { color: #fff; }
+.footer-form { display: flex; flex-direction: column; align-items: center; width: min(400px, 95%); }
+.form-title {
+  margin: 20px 0 10px;
+  color: #fff;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+.form-input {
+  width: 100%;
+  height: 40px;
+  padding: 0 10px;
+  color: #fff;
+  background: #2f4f4f;
+  border: 1px solid #fff;
+  border-radius: 8px;
+  outline: none;
+}
+.form-input:focus { border-color: #8fbc8f; }
+.form-input::placeholder { color: #c9d5d5; }
+.footer-button { margin-top: 30px; }
+@media (max-width: 700px) {
+  .section-main { padding-bottom: 85px; }
+  .section-main-title { font-size: 40px; }
+  .section-main-subtitle { font-size: 18px; }
+  .second-section { flex-direction: column; padding: 65px 0; }
+  .second-section-img { width: 100%; }
+  .second-section-info { margin: 0; }
+  .section-title { font-size: 27px; margin-bottom: 25px; }
+  .third-section, .footer { padding: 65px 15px; }
+}
